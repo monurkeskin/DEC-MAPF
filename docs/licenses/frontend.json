@@ -1,7 +1,7 @@
 {
   "scope": "GUI runtime closure plus Vite helper; full texts govern",
-  "lock_sha256": "87de992c44cb7eb8153f56a621502993fc273ddcc2e6affef572dc93647480ac",
-  "notices_sha256": "16e807cd4f466d7ffcdf4c0266f0460d58a297dc7cad95ed54df9c67843b255e",
+  "lock_sha256": "40a8d1fc344f015abf83c5bb9ff61aa248e82c303e5afd31b1cb2a3df490f5cd",
+  "notices_sha256": "0aabde27c72caa611b27b86a653201729cd4b440ef6e725785471d5785d36724",
   "components": [
     {
       "name": "@pixi/colord",
@@ -258,15 +258,15 @@
     },
     {
       "name": "vite",
-      "version": "8.3.0",
+      "version": "8.4.6",
       "license": "MIT",
       "package_path": "node_modules/vite",
-      "source": "https://registry.npmjs.org/vite/-/vite-8.3.0.tgz",
-      "integrity": "sha512-lhZBVvEHefgE+HQZC9O7EBJgCU/nVzFNl7vkS4RE0APtWLP02/8QVIkQtzBxPquh7lq5/78NHipTj7ODQ6XuyQ==",
+      "source": "https://registry.npmjs.org/vite/-/vite-8.4.6.tgz",
+      "integrity": "sha512-b1z0zEJbkB03Zew5iB1JBhEDjfukt/W8pSMyfe+nkXt6H5Etws8QMNrupnu2+sbvy8zwHmW7He47DrYXSgpdAw==",
       "notices": [
         {
           "file": "LICENSE.md",
-          "sha256": "387dd7baa307083401a27c58c362c30832f5ba1dba84f10cc22c33401523f45c"
+          "sha256": "32176de26c02f99a2f1b3e0a7f4c2bdc48b267ca54d08c3c4f95ab8a1376d56d"
         }
       ]
     }
